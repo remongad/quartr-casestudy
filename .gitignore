@@ -1,0 +1,8 @@
+output/
+logs/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+dags/__pycache__/
+fetcher/__pycache__/
